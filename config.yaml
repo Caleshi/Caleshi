@@ -1,0 +1,37 @@
+# Trading bot configuration
+tickers:
+  - AAPL
+  - MSFT
+  - GOOGL
+  - AMZN
+  - TSLA
+  - META
+  - NVDA
+  - JPM
+  - BRK-B
+  - SPY
+
+simulation:
+  initial_shares: 10       # shares per ticker at simulation start
+  initial_cash: 10000.0    # extra cash available to trade
+  lag_days: 30             # N days behind real market
+  interval: "1d"           # data interval: 1m, 5m, 15m, 1h, 1d
+
+strategy:
+  name: "sma_crossover"    # change to "custom" to use your own formula
+  short_window: 20
+  long_window: 50
+
+broker:
+  name: "alpaca"           # alpaca | ibkr
+  paper: true              # use paper trading account
+
+alpaca:
+  api_key: ""              # set in .env as ALPACA_API_KEY
+  secret_key: ""           # set in .env as ALPACA_SECRET_KEY
+  base_url: "https://paper-api.alpaca.markets"
+
+ibkr:
+  host: "127.0.0.1"
+  port: 7497               # 7496 for live, 7497 for paper TWS
+  client_id: 1
