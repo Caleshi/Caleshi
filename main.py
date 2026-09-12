@@ -258,6 +258,7 @@ def strategies() -> None:
     descriptions = {
         "sma_crossover": "Golden/death cross on two SMAs (default short=20, long=50)",
         "rsi":           "RSI overbought/oversold signals (default period=14)",
+        "sfcp":          "Shannon–Fisher Causality Plane (Fernandes et al. 2025) — BUY on high entropy, SELL on low",
         "custom":        "Your formula — edit bot/strategy/base.py → CustomStrategy",
     }
     for name, cls in STRATEGIES.items():
