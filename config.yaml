@@ -14,11 +14,24 @@ tickers:
 simulation:
   initial_shares: 10       # shares per ticker at simulation start
   initial_cash: 10000.0    # extra cash available to trade
-  lag_days: 30             # N days behind real market
+  lag_days: 90             # N days behind real market (increase for more trades)
   interval: "1d"           # data interval: 1m, 5m, 15m, 1h, 1d
 
 strategy:
-  name: "sma_crossover"    # change to "custom" to use your own formula
+  name: "sfcp"             # Shannon-Fisher Causality Plane (Fernandes et al. 2025)
+  # SFCP parameters
+  m: 5                     # embedding dimension for ordinal patterns (paper default: 5)
+  mode: "crossover"        # "crossover" (entropy momentum) or "absolute" (fixed thresholds)
+  # crossover mode: compare Hs of same-size window today vs lag days ago
+  window: 60               # rolling window size in days for Hs computation
+  lag: 15                  # shift of comparison window (days)
+  # absolute mode: fixed Hs thresholds (calibrated to paper Table 2)
+  buy_threshold: 0.92      # Hs >= this → BUY  (high entropy = efficient/random market)
+  sell_threshold: 0.82     # Hs <= this → SELL (low entropy = predictable/speculative)
+  # Paper reference values (Fernandes et al. 2025, Table 2):
+  #   XRP=0.984, BNB=0.980, BTC=0.976  near efficient (buy zone)
+  #   Gold=0.864, NYA=0.864, SP500=0.872 less efficient (sell zone)
+  # SMA fallback parameters (used if strategy: sma_crossover)
   short_window: 20
   long_window: 50
 
