@@ -1,6 +1,5 @@
 ## Hi, I'm Caleb 👋
 
-<!-- GUESS: one-line intro; adjust wording, university and focus. -->
 Statistics and data analysis student at UFPE, working mostly in **R** and **Python** on econometrics, efficiency analysis and public data.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caleb-martins-a1192a257/)
@@ -14,7 +13,7 @@ Statistics and data analysis student at UFPE, working mostly in **R** and **Pyth
 | Project | What it is | Stack |
 |---|---|---|
 | [Frontier Analysis of Police Dispatchment in Pernambuco](https://github.com/Caleshi/Frontier-Analysis-of-Police-Dispatchment-in-Pernambuco) | Non-parametric frontier analysis (DEA) of public police activity data in Pernambuco to find benchmark units. Code for the SBMAC paper below. | R, Benchmarking |
-| [bss](https://github.com/Caleshi/bss) | Crypto time-series investigation using MFN analysis, comparing the informational efficiency of cryptocurrencies and classical assets.|R |
+| [bss](https://github.com/Caleshi/bss) | Crypto time-series investigation using MFN analysis, comparing the informational efficiency of cryptocurrencies and classical assets. | R |
 | [streamlit_dengue](https://github.com/Caleshi/streamlit_dengue) |Interactive Streamlit dashboard exploring dengue case data. | Python, Streamlit |
 | [ProjetoControlTowerAoVivo](https://github.com/Caleshi/ProjetoControlTowerAoVivo) |Live "control tower" monitoring dashboard for operations data. | Python |
 | [Rprojects](https://github.com/Caleshi/Rprojects) | Collection of university analyses written in R. | R |
