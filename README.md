@@ -14,8 +14,8 @@ Statistics and data analysis student at UFPE, working mostly in **R** and **Pyth
 |---|---|---|
 | [Frontier Analysis of Police Dispatchment in Pernambuco](https://github.com/Caleshi/Frontier-Analysis-of-Police-Dispatchment-in-Pernambuco) | Non-parametric frontier analysis (DEA) of public police activity data in Pernambuco to find benchmark units. Code for the SBMAC paper below. | R, Benchmarking |
 | [bss](https://github.com/Caleshi/bss) | Crypto time-series investigation using MFN analysis, comparing the informational efficiency of cryptocurrencies and classical assets. | R |
-| [streamlit_dengue](https://github.com/Caleshi/streamlit_dengue) |Interactive Streamlit dashboard exploring dengue case data. | Python, Streamlit |
-| [ProjetoControlTowerAoVivo](https://github.com/Caleshi/ProjetoControlTowerAoVivo) |Live "control tower" monitoring dashboard for operations data. | Python |
+| [streamlit_dengue](https://github.com/Caleshi/streamlit_dengue) | Interactive Streamlit dashboard exploring dengue case data. | Python, Streamlit |
+| [ProjetoControlTowerAoVivo](https://github.com/Caleshi/ProjetoControlTowerAoVivo) | Live "control tower" monitoring dashboard for operations data. | Python |
 | [Rprojects](https://github.com/Caleshi/Rprojects) | Collection of university analyses written in R. | R |
 | [Working-in-Excel](https://github.com/Caleshi/Working-in-Excel) | Cleaning, organizing and configuring an open-source spreadsheet to show Excel skills. | Excel |
 
