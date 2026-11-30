@@ -14,9 +14,9 @@ Statistics and data analysis student at UFPE, working mostly in **R** and **Pyth
 | Project | What it is | Stack |
 |---|---|---|
 | [Frontier Analysis of Police Dispatchment in Pernambuco](https://github.com/Caleshi/Frontier-Analysis-of-Police-Dispatchment-in-Pernambuco) | Non-parametric frontier analysis (DEA) of public police activity data in Pernambuco to find benchmark units. Code for the SBMAC paper below. | R, Benchmarking |
-| [bss](https://github.com/Caleshi/bss) | Crypto time-series investigation using MFN analysis, comparing the informational efficiency of cryptocurrencies and classical assets. <!-- GUESS: assumed this is the code for the Physica A paper. --> | <!-- GUESS --> R |
-| [streamlit_dengue](https://github.com/Caleshi/streamlit_dengue) | <!-- GUESS: summary inferred from the name. --> Interactive Streamlit dashboard exploring dengue case data. | Python, Streamlit |
-| [ProjetoControlTowerAoVivo](https://github.com/Caleshi/ProjetoControlTowerAoVivo) | <!-- GUESS: summary inferred from the name. --> Live "control tower" monitoring dashboard for operations data. | Python |
+| [bss](https://github.com/Caleshi/bss) | Crypto time-series investigation using MFN analysis, comparing the informational efficiency of cryptocurrencies and classical assets.|R |
+| [streamlit_dengue](https://github.com/Caleshi/streamlit_dengue) |Interactive Streamlit dashboard exploring dengue case data. | Python, Streamlit |
+| [ProjetoControlTowerAoVivo](https://github.com/Caleshi/ProjetoControlTowerAoVivo) |Live "control tower" monitoring dashboard for operations data. | Python |
 | [Rprojects](https://github.com/Caleshi/Rprojects) | Collection of university analyses written in R. | R |
 | [Working-in-Excel](https://github.com/Caleshi/Working-in-Excel) | Cleaning, organizing and configuring an open-source spreadsheet to show Excel skills. | Excel |
 
@@ -25,7 +25,7 @@ Statistics and data analysis student at UFPE, working mostly in **R** and **Pyth
 ### 📄 Publications
 
 - **The battle of informational efficiency: Cryptocurrencies vs. classical assets**, *Physica A* (2025).
-  [Paper](https://www.sciencedirect.com/science/article/abs/pii/S0378437125000792) · [Code](https://github.com/Caleshi/bss) <!-- GUESS: code repo -->
+  [Paper](https://www.sciencedirect.com/science/article/abs/pii/S0378437125000792) · [Code](https://github.com/Caleshi/bss)
 - **Análise de fronteira não paramétricas em dados em painéis para a identificação de benchmarking estratégicos na gestão da segurança pública em Pernambuco**, *Proceedings of the SBMAC*.
   [Paper](https://proceedings.sbmac.org.br/sbmac/article/view/4465) · [Code](https://github.com/Caleshi/Frontier-Analysis-of-Police-Dispatchment-in-Pernambuco)
 
